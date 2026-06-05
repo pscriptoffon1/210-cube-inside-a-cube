@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        body {
+            background: #eee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            perspective: 800px;
+        }
+
+        .scene {
+            position: relative;
+            transform-style: preserve-3d;
+            animation: rotateScene 6s infinite linear;
+        }
+   .scene2 {
+            position: relative;
+            transform-style: preserve-3d;
+            animation: rotateScene 6s infinite linear;
+            left: 300px;
+        }
+        .cube {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            transform-style: preserve-3d;
+        }
+
+        .face {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            opacity: 0.9;
+        }
+
+        /* Цвета */
+        .red .face {
+            background: red;
+        }
+
+        .green .face {
+            background: limegreen;
+        }
+
+        .blue .face {
+            background: blue;
+        }
+
+        /* Грани куба */
+        .front {
+            transform: translateZ(30px);
+        }
+
+        .back {
+            transform: rotateY(180deg) translateZ(30px);
+        }
+
+        .right {
+            transform: rotateY(90deg) translateZ(30px);
+        }
+
+        .left {
+            transform: rotateY(-90deg) translateZ(30px);
+        }
+
+        .top {
+            transform: rotateX(90deg) translateZ(30px);
+        }
+
+        .bottom {
+            transform: rotateX(-90deg) translateZ(30px);
+        }
+
+        /* Позиции как на картинке */
+        .topBlock {
+            transform: translateY(-120px);
+        }
+
+        .centerTop {
+            transform: translateY(-120px);
+        }
+
+        .centerBottom {
+            transform: translateX(100px);
+        }
+
+        .bottomBlock {
+            transform: translateY(120px);
+        }
+
+        .leftSide {
+            transform: translateX(-100px);
+        }
+
+        .rightSide {
+            transform: translateX(100px);
+        }
+
+        /* Анимация вращения */
+        @keyframes rotateScene {
+            from {
+                transform: rotateX(20deg) rotateY(0deg);
+            }
+
+            to {
+                transform: rotateX(20deg) rotateY(360deg);
+            }
+        }
+
+            @keyframes cube {
+            from {
+                transform: rotateX(20deg) rotateY(0deg);
+            }
+
+            to {
+                transform: rotateX(20deg) rotateY(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="scene"> <!-- Верх -->
+        <div class="cube green topBlock">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+        <div class="cube red centerTop">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div> <!-- Боковые -->
+        <div class="cube blue leftSide centerTop">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+        <div class="cube blue rightSide centerTop">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div> <!-- Низ -->
+        <div class="cube red centerBottom">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+        <div class="cube green bottomBlock">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+    </div>
+        <div class="scene2"> <!-- Верх -->
+        <div class="cube green topBlock">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+        <div class="cube red centerTop">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div> <!-- Боковые -->
+        <div class="cube blue leftSide centerTop">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+        <div class="cube blue rightSide centerTop">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div> <!-- Низ -->
+        <div class="cube red centerBottom">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+        <div class="cube green bottomBlock">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+    </div>
+</body>
+
+</html>
